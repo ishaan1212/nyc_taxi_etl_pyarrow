@@ -1,0 +1,21 @@
+paths:
+  raw_data: data/raw
+  staging_data: data/staging
+  curated_data: data/curated
+
+dataset:
+  taxi_type: yellow
+  year: 2023
+  months:
+    - "01"
+    - "02"
+    - "03"
+
+columns:
+  sample_columns:
+    - VendorID
+    - tpep_pickup_datetime
+    - tpep_dropoff_datetime
+    - trip_distance
+    - fare_amount
+    - total_amount
